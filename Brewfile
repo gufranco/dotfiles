@@ -58,6 +58,9 @@ brew 'gnu-units'
 brew 'gnu-which'
 brew 'gpatch'
 brew 'grep'
+brew 'uutils-coreutils', link: false
+brew 'uutils-diffutils', link: false
+brew 'uutils-findutils', link: false
 
 ################################################################################
 # Command-Line Utilities

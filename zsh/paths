@@ -91,3 +91,10 @@ export PATH="$PATH:$HOMEBREW_PREFIX/opt/util-linux/sbin"
 export PATH="$HOMEBREW_PREFIX/opt/moreutils/bin:$PATH"
 export PATH="$HOMEBREW_PREFIX/opt/parallel/bin:$PATH"
 export PATH="$HOMEBREW_PREFIX/opt/patchutils/bin:$PATH"
+
+################################################################################
+# uutils (installed, kept off PATH so the GNU utilities above stay in use)
+################################################################################
+# export PATH="$HOMEBREW_PREFIX/opt/uutils-coreutils/libexec/uubin:$PATH"
+# export PATH="$HOMEBREW_PREFIX/opt/uutils-diffutils/libexec/uubin:$PATH"
+# export PATH="$HOMEBREW_PREFIX/opt/uutils-findutils/libexec/uubin:$PATH"

@@ -385,7 +385,6 @@ brew 'mkcert'
 brew 'pre-commit'
 brew 'pygments'
 brew 'universal-ctags'
-brew 'watchman'
 
 ################################################################################
 # System Monitoring

@@ -316,6 +316,8 @@ brew 'libtool'
 brew 'llvm'
 brew 'm4'
 brew 'make'
+brew 'mingw-w64'
+brew 'pkgconf'
 
 ################################################################################
 # Libraries
@@ -326,6 +328,7 @@ brew 'libiconv'
 brew 'ncurses'
 brew 'openssl'
 brew 'readline'
+brew 'sdl2-compat'
 brew 'shared-mime-info'
 brew 'zlib'
 
@@ -598,7 +601,20 @@ cask 'gufranco/tap/pixelorama'
 # Electronics & Microcontrollers
 ################################################################################
 brew 'arduino-cli'
+brew 'sigrok-cli'
+brew 'tio'
 cask 'arduino-ide'
+cask 'kicad'
+
+################################################################################
+# FPGA & Hardware Description
+################################################################################
+brew 'icarus-verilog'
+brew 'sby'
+brew 'surfer'
+brew 'verilator'
+brew 'yices2'
+brew 'yosys'
 
 ################################################################################
 # Video Editing & Recording

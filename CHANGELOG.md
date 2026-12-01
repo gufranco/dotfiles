@@ -1,3 +1,18 @@
+# [2.7.0](https://github.com/gufranco/dotfiles/compare/v2.6.0...v2.7.0) (2026-12-01)
+
+
+### Bug Fixes
+
+* **tmux:** turn off the battery percentage label ([a849393](https://github.com/gufranco/dotfiles/commit/a849393e930b967fa1152140a8233b56d572fc54))
+* **zsh:** declare the globals spaceship assigns ([346e35e](https://github.com/gufranco/dotfiles/commit/346e35e2651cb1278fb742c45dac5f829a585d34))
+
+
+### Features
+
+* **brew:** add agent-browser ([15c0a8b](https://github.com/gufranco/dotfiles/commit/15c0a8bda68240447797d15f89532b5b381ff8e6))
+* **brew:** add fpga and hardware tools ([8cd3cdd](https://github.com/gufranco/dotfiles/commit/8cd3cdd8b11837c5e872f9109eec3f9311408c23))
+* **brew:** add uutils, kept off PATH ([e6162c7](https://github.com/gufranco/dotfiles/commit/e6162c777fa344ab3faed22673d6303807fc06d4))
+
 # [2.6.0](https://github.com/gufranco/dotfiles/compare/v2.5.0...v2.6.0) (2026-11-28)
 
 

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-browser.dev/schema.json",
+  "ignoreHttpsErrors": false,
+  "allowFileAccess": false,
+  "autoConnect": false,
+  "noWebmcp": true,
+  "restoreSave": "never",
+  "contentBoundaries": true,
+  "maxOutput": 50000,
+  "idleTimeout": "5m",
+  "screenshotFormat": "png"
+}

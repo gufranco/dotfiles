@@ -1,0 +1,18 @@
+{
+  "default": "deny",
+  "allow": [
+    "navigate", "back", "forward", "reload", "close",
+    "tab_list", "tab_new", "tab_switch", "tab_close",
+    "snapshot", "screenshot", "a11y", "vitals", "console", "errors",
+    "read", "url", "title", "content", "gettext", "getattribute",
+    "innertext", "innerhtml", "inputvalue", "boundingbox", "styles", "count",
+    "isvisible", "isenabled", "ischecked",
+    "find", "getbyrole", "getbytext", "getbylabel", "getbyplaceholder",
+    "getbyalttext", "getbytitle", "getbytestid", "nth", "frame", "mainframe",
+    "scroll", "scrollintoview", "wheel",
+    "wait", "waitforurl", "waitforloadstate", "waitforfunction",
+    "click", "dblclick", "tap", "fill", "type", "clear", "select", "check", "uncheck",
+    "hover", "focus", "press", "keydown", "keyup", "drag", "mousemove",
+    "evaluate", "viewport", "device", "emulatemedia"
+  ]
+}

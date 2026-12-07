@@ -46,6 +46,11 @@ export COLORTERM=truecolor
 export CLAUDE_CODE_DISABLE_ADAPTIVE_THINKING=1
 
 ################################################################################
+# agent-browser
+################################################################################
+export AGENT_BROWSER_ACTION_POLICY="$HOME/.dotfiles/agent-browser/policy.json"
+
+################################################################################
 # Python
 ################################################################################
 export PYTHONSTARTUP="$HOME/.dotfiles/python/pythonrc"

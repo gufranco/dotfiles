@@ -108,8 +108,6 @@ link "$DOTFILES/mise/config.toml" "$HOME/.config/mise/config.toml"
 link "$DOTFILES/ghostty" "$HOME/.config/ghostty"
 link "$DOTFILES/ghostty/config" "$HOME/Library/Application Support/com.mitchellh.ghostty/config"
 link "$DOTFILES/htop/htoprc" "$HOME/.config/htop/htoprc"
-link "$DOTFILES/bat/config" "$HOME/.config/bat/config"
-link "$DOTFILES/bat/catppuccin/themes" "$HOME/.config/bat/themes"
 link "$DOTFILES/cmus/rc" "$HOME/.config/cmus/rc"
 link "$DOTFILES/gh/config.yml" "$HOME/.config/gh/config.yml"
 link "$DOTFILES/k9s/config.yml" "$HOME/.config/k9s/config.yml"
@@ -150,7 +148,6 @@ defaults write com.apple.desktopservices DSDontWriteUSBStores -bool true
 defaults write com.apple.desktopservices DSDontWriteNetworkStores -bool true
 
 mise trust "$DOTFILES/mise/config.toml"
-bat cache --build
 
 clone https://github.com/gufranco/claude-engineering-rules.git "$HOME/.claude"
 

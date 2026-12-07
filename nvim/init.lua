@@ -153,7 +153,6 @@ require("lazy").setup({
   {
     "ibhagwan/fzf-lua",
     dependencies = { "nvim-tree/nvim-web-devicons" },
-    opts = { winopts = { preview = { default = "bat" } } },
     keys = {
       { "<C-p>", "<cmd>FzfLua files<cr>", desc = "Files" },
       { "<leader>f", "<cmd>FzfLua live_grep<cr>", desc = "Ripgrep search" },

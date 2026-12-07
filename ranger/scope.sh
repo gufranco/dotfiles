@@ -43,9 +43,7 @@ handle_mime() {
 
   case "${mimetype}" in
     text/*)
-      bat --color=always --style=numbers --line-range=:500 \
-        --terminal-width="${PV_WIDTH}" -- "${FILE_PATH}" && exit 5
-      cat "${FILE_PATH}" && exit 5
+      head -n "${PV_HEIGHT}" -- "${FILE_PATH}" && exit 5
       ;;
     image/*)
       exiftool "${FILE_PATH}" && exit 5

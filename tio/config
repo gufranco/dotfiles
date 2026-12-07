@@ -1,0 +1,9 @@
+[default]
+baudrate = 115200
+databits = 8
+parity = none
+stopbits = 1
+flow = none
+timestamp = true
+timestamp-format = iso8601
+script-run = never

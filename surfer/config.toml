@@ -1,0 +1,12 @@
+autoreload_files = "Never"
+autoload_sibling_state_files = "Never"
+
+[behavior]
+keep_during_reload = false
+
+[wcp]
+autostart = false
+address = "127.0.0.1:54321"
+
+[server]
+bind_address = "127.0.0.1"

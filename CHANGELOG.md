@@ -1,3 +1,12 @@
+# [2.8.0](https://github.com/gufranco/dotfiles/compare/v2.7.0...v2.8.0) (2026-12-07)
+
+
+### Features
+
+* **agent-browser:** add config and action policy ([5a46d7d](https://github.com/gufranco/dotfiles/commit/5a46d7d12376d897f6279785076de4d0427cd09c))
+* **surfer:** keep the viewer local and manual ([39cd844](https://github.com/gufranco/dotfiles/commit/39cd8448783a69c4787cfbcca083d7d71183a69a))
+* **tio:** add serial console defaults ([c4fa97e](https://github.com/gufranco/dotfiles/commit/c4fa97ed05a011d3a1f06a54e15e2a24a56197c4))
+
 # [2.7.0](https://github.com/gufranco/dotfiles/compare/v2.6.0...v2.7.0) (2026-12-01)
 
 

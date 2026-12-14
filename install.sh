@@ -69,6 +69,26 @@ brew bundle --verbose --file "$DOTFILES/Brewfile" || true
 for shell in bash zsh; do
   grep -x "$HOMEBREW_PREFIX/bin/$shell" /etc/shells || echo "$HOMEBREW_PREFIX/bin/$shell" | sudo tee -a /etc/shells
 done
+
+if [ -f /etc/pam.d/sudo_local.template ]; then
+  pam_reattach=/Library/PAM/pam_reattach.so
+  if [ -f "$HOMEBREW_PREFIX/lib/pam/pam_reattach.so" ] && ! cmp -s "$HOMEBREW_PREFIX/lib/pam/pam_reattach.so" "$pam_reattach"; then
+    sudo install -v -d -o root -g wheel -m 755 "$(dirname "$pam_reattach")"
+    sudo install -v -o root -g wheel -m 444 "$HOMEBREW_PREFIX/lib/pam/pam_reattach.so" "$pam_reattach"
+  fi
+  sudo_local="$(mktemp)"
+  if [ -f "$pam_reattach" ]; then
+    printf 'auth       optional       %s ignore_ssh\n' "$pam_reattach" >"$sudo_local"
+  fi
+  printf 'auth       sufficient     pam_tid.so\n' >>"$sudo_local"
+  if ! cmp -s "$sudo_local" /etc/pam.d/sudo_local; then
+    if [ -e /etc/pam.d/sudo_local ]; then
+      sudo mv -v /etc/pam.d/sudo_local "/etc/pam.d/sudo_local.backup.$(date +%s)"
+    fi
+    sudo install -v -o root -g wheel -m 444 "$sudo_local" /etc/pam.d/sudo_local
+  fi
+  rm -f "$sudo_local"
+fi
 [ "$SHELL" = "$HOMEBREW_PREFIX/bin/zsh" ] || chsh -s "$HOMEBREW_PREFIX/bin/zsh" || true
 
 clone https://github.com/robbyrussell/oh-my-zsh.git "$HOME/.oh-my-zsh"

@@ -555,6 +555,7 @@ cask 'stats'
 # Displays & Peripherals
 ################################################################################
 # cask 'displaylink'
+cask 'gufranco/tap/huion-tablet'
 cask 'monitorcontrol'
 cask 'openlogi'
 

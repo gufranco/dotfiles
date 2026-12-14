@@ -1,3 +1,10 @@
+# [2.10.0](https://github.com/gufranco/dotfiles/compare/v2.9.0...v2.10.0) (2026-12-14)
+
+
+### Features
+
+* **install:** use touch id for sudo ([525f6e1](https://github.com/gufranco/dotfiles/commit/525f6e17bbb72d02fccf5023e6cffcb85328b70c))
+
 # [2.9.0](https://github.com/gufranco/dotfiles/compare/v2.8.0...v2.9.0) (2026-12-14)
 
 

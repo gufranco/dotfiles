@@ -1,3 +1,10 @@
+# [2.9.0](https://github.com/gufranco/dotfiles/compare/v2.8.0...v2.9.0) (2026-12-14)
+
+
+### Features
+
+* **brew:** add the huion tablet driver ([c02fa0a](https://github.com/gufranco/dotfiles/commit/c02fa0aeb468b5fd76ac6a0810822d9294fd28c2))
+
 # [2.8.0](https://github.com/gufranco/dotfiles/compare/v2.7.0...v2.8.0) (2026-12-07)
 
 

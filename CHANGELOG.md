@@ -1,3 +1,10 @@
+# [2.11.0](https://github.com/gufranco/dotfiles/compare/v2.10.0...v2.11.0) (2026-12-17)
+
+
+### Features
+
+* **brew:** add fish, checkmake and markdownlint ([c55888a](https://github.com/gufranco/dotfiles/commit/c55888a05c0943780c6eab11367bfbe1e77efe11))
+
 # [2.10.0](https://github.com/gufranco/dotfiles/compare/v2.9.0...v2.10.0) (2026-12-14)
 
 

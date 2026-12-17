@@ -100,7 +100,7 @@ function f5() {
   # Package manager caches
   command -v npm >/dev/null && { npm cache verify || ((failed++)); }
   command -v pnpm >/dev/null && { pnpm store prune || ((failed++)); }
-  command -v yarn >/dev/null && { yarn cache clean || ((failed++)); }
+  command -v yarn >/dev/null && { (cd "$HOME" && yarn cache clean) || ((failed++)); }
   command -v uv >/dev/null && ! pgrep -x uv >/dev/null && { UV_LOCK_TIMEOUT=15 uv cache prune || ((failed++)); }
   command -v go >/dev/null && { go clean -cache || ((failed++)); }
   command -v pod >/dev/null && { pod cache clean --all || ((failed++)); }

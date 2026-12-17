@@ -24,6 +24,7 @@ tap 'withgraphite/tap', trusted: true
 # Shells
 ################################################################################
 brew 'bash'
+brew 'fish'
 brew 'zsh'
 
 ################################################################################
@@ -336,7 +337,9 @@ brew 'zlib'
 # Linters - Shell, CI & Containers
 ################################################################################
 brew 'actionlint'
+brew 'checkmake'
 brew 'hadolint'
+brew 'markdownlint-cli2'
 brew 'shellcheck'
 brew 'shfmt'
 brew 'yamllint'

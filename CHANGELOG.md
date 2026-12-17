@@ -1,3 +1,10 @@
+## [2.11.1](https://github.com/gufranco/dotfiles/compare/v2.11.0...v2.11.1) (2026-12-17)
+
+
+### Bug Fixes
+
+* **zsh:** run yarn cache clean from home ([d9db7d0](https://github.com/gufranco/dotfiles/commit/d9db7d0fcb5a39e4401383eb6a2787bde8b9aa3a))
+
 # [2.11.0](https://github.com/gufranco/dotfiles/compare/v2.10.0...v2.11.0) (2026-12-17)
 
 

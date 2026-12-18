@@ -736,10 +736,9 @@ unless ENV['CI']
   mas 'Xcode', id: 497_799_835
   mas 'Amphetamine', id: 937_984_704
   mas 'Conji', id: 1_515_014_813
-  # mas 'GarageBand', id: 682_658_836
-  # mas 'DefleMask Tracker', id: 1_560_048_103
+  mas 'GarageBand', id: 682_658_836
 
-  if Hardware::CPU.arm? && storage >= 2048
+  if Hardware::CPU.arm? && storage >= 1024
     mas 'Cyberpunk 2077', id: 6_633_429_424
     mas 'Death Stranding', id: 6_449_748_961
     mas 'Resident Evil 2', id: 1_640_632_432

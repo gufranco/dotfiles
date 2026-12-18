@@ -349,7 +349,9 @@ cask 'gufranco/tap/lazpaint' if Hardware::CPU.intel?
 ################################################################################
 # Image & Graphics - Pixel Art & Sprites
 ################################################################################
-brew 'gufranco/tap/aseprite', postinstall: '{ [ ! -L /Applications/Aseprite.app ] || rm /Applications/Aseprite.app; } && rsync -a --delete "${HOMEBREW_PREFIX:?}/opt/aseprite/Aseprite.app/" /Applications/Aseprite.app/'
+brew 'gufranco/tap/aseprite',
+     postinstall: 'rm -rf /Applications/Aseprite.app && ' \
+                  'ditto "${HOMEBREW_PREFIX:?}/opt/aseprite/Aseprite.app" /Applications/Aseprite.app'
 cask 'gufranco/tap/libresprite'
 cask 'gufranco/tap/pikopixel' if Hardware::CPU.intel?
 cask 'gufranco/tap/pixelorama'

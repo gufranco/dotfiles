@@ -1,3 +1,16 @@
+# [2.12.0](https://github.com/gufranco/dotfiles/compare/v2.11.1...v2.12.0) (2026-12-18)
+
+
+### Bug Fixes
+
+* **brew:** copy Aseprite.app with ditto ([e11a3fc](https://github.com/gufranco/dotfiles/commit/e11a3fc2fafde70f59aef5c0fde35861d852eaf1))
+
+
+### Features
+
+* **brew:** add GarageBand, games from 1 TB ([9444942](https://github.com/gufranco/dotfiles/commit/944494279fc2b2ba943e36affbe8d0c337e49bc0))
+* **brew:** swap in free native apps ([bbdeb7f](https://github.com/gufranco/dotfiles/commit/bbdeb7fa198fb66f2bd3b7fe6510eb82682aad37))
+
 ## [2.11.1](https://github.com/gufranco/dotfiles/compare/v2.11.0...v2.11.1) (2026-12-17)
 
 

@@ -25,7 +25,7 @@ tap 'withgraphite/tap', trusted: true
 ################################################################################
 brew 'agent-browser'
 brew 'rtk'
-cask 'claude'
+# cask 'claude'
 cask 'claude-code@latest'
 
 ################################################################################
@@ -33,7 +33,7 @@ cask 'claude-code@latest'
 ################################################################################
 brew 'apfel' if Hardware::CPU.arm?
 brew 'ollama'
-cask 'lm-studio' if Hardware::CPU.arm?
+# cask 'lm-studio' if Hardware::CPU.arm?
 
 ################################################################################
 # Analytics & Monitoring - System
@@ -125,13 +125,13 @@ brew 'pgcli'
 brew 'supabase'
 cask 'db-browser-for-sqlite'
 cask 'dbeaver-community'
-cask 'mongodb-compass'
-cask 'redis-insight'
+# cask 'mongodb-compass'
+# cask 'redis-insight'
 
 ################################################################################
 # Design Tools
 ################################################################################
-cask 'figma'
+# cask 'figma'
 
 ################################################################################
 # Developer Tools - Languages & Runtimes
@@ -280,7 +280,7 @@ brew 'toxiproxy'
 # Developer Tools - HTTP Debugging
 ################################################################################
 cask 'mitmproxy'
-cask 'postman'
+# cask 'postman'
 
 ################################################################################
 # Developer Tools - Utilities
@@ -401,8 +401,8 @@ cask 'ngrok'
 ################################################################################
 # Note-Taking & Writing
 ################################################################################
-cask 'granola'
-cask 'obsidian'
+# cask 'granola'
+# cask 'obsidian'
 
 ################################################################################
 # PDF Tools
@@ -418,7 +418,7 @@ cask 'skim'
 ################################################################################
 cask 'libreoffice'
 cask 'libreoffice-language-pack'
-cask 'linear'
+# cask 'linear'
 
 ################################################################################
 # Screenshot & Recording
@@ -612,7 +612,7 @@ brew 'ffmpeg'
 brew 'gufranco/tap/jimaku'
 brew 'gufranco/tap/yakitsuke'
 cask 'handbrake-app'
-cask 'losslesscut'
+# cask 'losslesscut'
 
 ################################################################################
 # Video & Media - Players
@@ -631,7 +631,7 @@ cask 'rectangle'
 brew 'arduino-cli'
 brew 'sigrok-cli'
 brew 'tio'
-cask 'arduino-ide'
+# cask 'arduino-ide'
 cask 'kicad'
 
 ################################################################################
@@ -648,14 +648,14 @@ brew 'yosys'
 # Game Engines
 ################################################################################
 cask 'defold'
-cask 'gb-studio'
-cask 'gdevelop'
+# cask 'gb-studio'
+# cask 'gdevelop'
 cask 'godot'
 
 ################################################################################
 # Level Editors
 ################################################################################
-cask 'gufranco/tap/ldtk'
+# cask 'gufranco/tap/ldtk'
 cask 'tiled'
 
 ################################################################################

@@ -21,31 +21,447 @@ tap 'oven-sh/bun', trusted: true
 tap 'withgraphite/tap', trusted: true
 
 ################################################################################
-# Shells
+# AI Tools - Assistants & Coding Agents
 ################################################################################
-brew 'bash'
-brew 'fish'
-brew 'zsh'
+brew 'agent-browser'
+brew 'rtk'
+cask 'claude'
+cask 'claude-code@latest'
 
 ################################################################################
-# Terminal Multiplexers
+# AI Tools - Local Inference
 ################################################################################
-brew 'pam-reattach'
-brew 'screen'
-brew 'tmux'
-brew 'tmuxp'
+brew 'apfel' if Hardware::CPU.arm?
+brew 'ollama'
+cask 'lm-studio' if Hardware::CPU.arm?
 
 ################################################################################
-# Shell Helpers
+# Analytics & Monitoring - System
+################################################################################
+brew 'fastfetch'
+brew 'htop'
+brew 'macmon' if Hardware::CPU.arm?
+brew 'osx-cpu-temp' if Hardware::CPU.intel?
+cask 'coconutbattery'
+cask 'mx-power-gadget' if Hardware::CPU.arm?
+cask 'stats'
+
+################################################################################
+# Analytics & Monitoring - Logs
+################################################################################
+brew 'goaccess'
+brew 'lnav'
+
+################################################################################
+# Audio & Music - Players
+################################################################################
+brew 'bjarneo/cliamp/cliamp'
+brew 'cmus'
+cask 'foobar2000'
+cask 'spotify'
+
+################################################################################
+# Audio & Music - DAWs & Audio Editors
+################################################################################
+cask 'ableton-live-suite'
+cask 'audacity'
+cask 'gufranco/tap/lmms' if Hardware::CPU.intel?
+cask 'gufranco/tap/m-vave-cubesuite' if Hardware::CPU.intel?
+cask 'gufranco/tap/m-vave-m-upgrade'
+cask 'gufranco/tap/m-vave-midi-suite'
+cask 'midi-monitor'
+cask 'reaper'
+
+################################################################################
+# Audio & Music - Trackers & Chiptune
+################################################################################
+cask 'gufranco/tap/furnace'
+cask 'gufranco/tap/sunvox'
+
+################################################################################
+# Audio & Music - Synthesizers
+################################################################################
+cask 'gufranco/tap/socalabs-sn76489'
+cask 'surge-xt'
+cask 'vcv-rack'
+
+################################################################################
+# Backup & Sync
+################################################################################
+brew 'rclone'
+brew 'rsync'
+cask 'maestral'
+
+################################################################################
+# Browsers & Web
+################################################################################
+brew 'browsh-org/browsh/browsh'
+brew 'lynx'
+cask 'firefox'
+cask 'google-chrome'
+
+################################################################################
+# Calendar & Time
+################################################################################
+brew 'tty-clock'
+
+################################################################################
+# Clipboard Managers
+################################################################################
+cask 'maccy'
+
+################################################################################
+# Database Tools
+################################################################################
+brew 'libpq'
+brew 'mongocli'
+brew 'pgcli'
+brew 'supabase'
+cask 'db-browser-for-sqlite'
+cask 'dbeaver-community'
+cask 'mongodb-compass'
+cask 'redis-insight'
+
+################################################################################
+# Design Tools
+################################################################################
+cask 'figma'
+
+################################################################################
+# Developer Tools - Languages & Runtimes
+################################################################################
+brew 'oven-sh/bun/bun', link: true
+brew 'clojure/tools/clojure'
+brew 'go', link: true
+brew 'node', link: true
+brew 'openjdk@21', link: false
+brew 'python', link: true
+brew 'ruby', link: true
+brew 'rust', link: true
+
+################################################################################
+# Developer Tools - Package & Version Managers
+################################################################################
+brew 'cocoapods'
+brew 'conan'
+brew 'mise'
+brew 'pnpm'
+brew 'uv'
+brew 'yarn'
+
+################################################################################
+# Developer Tools - Compilers & Build Tools
+################################################################################
+brew 'autoconf'
+brew 'automake'
+brew 'bear'
+brew 'binutils'
+brew 'bison'
+brew 'cmake'
+brew 'gcc'
+brew 'gperf'
+brew 'libtool'
+brew 'llvm'
+brew 'm4'
+brew 'make'
+brew 'mingw-w64'
+brew 'pkgconf'
+
+################################################################################
+# Developer Tools - Libraries
+################################################################################
+brew 'ca-certificates'
+brew 'gettext'
+brew 'libiconv'
+brew 'ncurses'
+brew 'openssl'
+brew 'readline'
+brew 'sdl2-compat'
+brew 'shared-mime-info'
+brew 'zlib'
+
+################################################################################
+# Developer Tools - Containers
+################################################################################
+brew 'colima'
+brew 'ctop'
+brew 'dive'
+brew 'docker'
+brew 'docker-credential-helper'
+brew 'gufranco/tap/kiban'
+brew 'lima-additional-guestagents'
+
+################################################################################
+# Developer Tools - Kubernetes
+################################################################################
+brew 'helm'
+brew 'k9s'
+brew 'kubectx'
+brew 'kubernetes-cli'
+
+################################################################################
+# Developer Tools - Infrastructure as Code
+################################################################################
+brew 'ansible'
+brew 'opentofu'
+brew 'hashicorp/tap/terraform'
+brew 'terraform-docs'
+
+################################################################################
+# Developer Tools - Cloud & SaaS CLIs
+################################################################################
+brew 'awscli'
+brew 'flyctl'
+brew 'stripe-cli'
+cask 'session-manager-plugin'
+cask 'vercel'
+
+################################################################################
+# Developer Tools - JSON & YAML
+################################################################################
+brew 'jq'
+brew 'yq'
+
+################################################################################
+# Developer Tools - Shell, CI & Container Linters
+################################################################################
+brew 'actionlint'
+brew 'checkmake'
+brew 'hadolint'
+brew 'markdownlint-cli2'
+brew 'shellcheck'
+brew 'shfmt'
+brew 'yamllint'
+
+################################################################################
+# Developer Tools - Language Linters
+################################################################################
+brew 'ast-grep'
+brew 'cppcheck'
+brew 'detekt'
+brew 'gnu-indent'
+brew 'golangci-lint'
+brew 'luacheck'
+brew 'pmd'
+brew 'pyright'
+brew 'rubocop'
+brew 'swiftlint'
+brew 'vint'
+
+################################################################################
+# Developer Tools - Spelling & Prose Linters
+################################################################################
+brew 'aspell'
+brew 'typos-cli'
+brew 'vale'
+
+################################################################################
+# Developer Tools - Testing & Coverage
+################################################################################
+brew 'bats-core'
+brew 'gcovr'
+brew 'lychee'
+
+################################################################################
+# Developer Tools - Benchmarking & Load Testing
+################################################################################
+brew 'hyperfine'
+brew 'k6'
+brew 'stress-ng'
+brew 'toxiproxy'
+
+################################################################################
+# Developer Tools - HTTP Debugging
+################################################################################
+cask 'mitmproxy'
+cask 'postman'
+
+################################################################################
+# Developer Tools - Utilities
+################################################################################
+brew 'act'
+brew 'entr'
+brew 'fswatch'
+brew 'mkcert'
+brew 'pre-commit'
+brew 'pygments'
+brew 'universal-ctags'
+
+################################################################################
+# Email & Communication
+################################################################################
+brew 'mailutils'
+brew 'neomutt'
+brew 'newsboat'
+brew 'urlview'
+cask 'discord'
+cask 'slack'
+
+################################################################################
+# File Management - Navigation & Search
+################################################################################
+brew 'fd'
+brew 'fzf'
+brew 'ranger'
+brew 'ripgrep'
+brew 'zoxide'
+
+################################################################################
+# File Management - Remote Transfer
+################################################################################
+cask 'cyberduck'
+
+################################################################################
+# Git & Version Control
+################################################################################
+brew 'difftastic'
+brew 'git'
+brew 'git-absorb'
+brew 'git-cliff'
+brew 'git-crypt'
+brew 'git-delta'
+brew 'git-extras'
+brew 'git-filter-repo'
+brew 'tig'
+
+################################################################################
+# Git & Version Control - Hosting CLIs
+################################################################################
+brew 'gh'
+brew 'glab'
+brew 'withgraphite/tap/graphite'
+
+################################################################################
+# Image & Graphics - Processing
+################################################################################
+brew 'exiftool'
+brew 'imagemagick'
+brew 'pngquant'
+brew 'potrace'
+
+################################################################################
+# Image & Graphics - Editing & Painting
+################################################################################
+cask 'gimp'
+cask 'krita'
+cask 'gufranco/tap/lazpaint' if Hardware::CPU.intel?
+
+################################################################################
+# Image & Graphics - Pixel Art & Sprites
+################################################################################
+brew 'gufranco/tap/aseprite', postinstall: '{ [ ! -L /Applications/Aseprite.app ] || rm /Applications/Aseprite.app; } && rsync -a --delete "${HOMEBREW_PREFIX:?}/opt/aseprite/Aseprite.app/" /Applications/Aseprite.app/'
+cask 'gufranco/tap/libresprite'
+cask 'gufranco/tap/pikopixel' if Hardware::CPU.intel?
+cask 'gufranco/tap/pixelorama'
+
+################################################################################
+# Network Tools - Diagnostics
+################################################################################
+brew 'bandwhich'
+brew 'doggo'
+brew 'gping'
+brew 'mtr'
+brew 'nmap'
+brew 'telnet'
+brew 'whois'
+cask 'wireshark-app'
+
+################################################################################
+# Network Tools - HTTP & Downloads
+################################################################################
+brew 'curl'
+brew 'grpcurl'
+brew 'internetarchive'
+brew 'wget'
+brew 'yt-dlp'
+cask 'jdownloader'
+cask 'transmission'
+
+################################################################################
+# Network Tools - Remote Access & Tunnels
+################################################################################
+brew 'cloudflared'
+brew 'sshpass'
+cask 'ngrok'
+
+################################################################################
+# Note-Taking & Writing
+################################################################################
+cask 'granola'
+cask 'obsidian'
+
+################################################################################
+# PDF Tools
+################################################################################
+brew 'pandoc'
+brew 'poppler'
+brew 'tectonic'
+cask 'calibre'
+
+################################################################################
+# Productivity
+################################################################################
+cask 'libreoffice'
+cask 'libreoffice-language-pack'
+cask 'linear'
+
+################################################################################
+# Screenshot & Recording
 ################################################################################
 brew 'asciinema'
-brew 'atuin'
-brew 'direnv'
-brew 'gum'
 brew 'vhs'
+cask 'keycastr'
+cask 'obs'
+cask 'shottr'
 
 ################################################################################
-# GNU Core Utilities
+# Security & Privacy - Secrets & Encryption
+################################################################################
+brew 'doppler'
+brew 'gufranco/tap/fusho'
+brew 'gnupg'
+brew 'pinentry-mac'
+brew 'sops'
+
+################################################################################
+# Security & Privacy - Scanning & Signing
+################################################################################
+brew 'cosign'
+brew 'gitleaks'
+brew 'semgrep'
+brew 'trivy'
+brew 'zizmor'
+
+################################################################################
+# Security & Privacy - Web Security Scanners
+################################################################################
+brew 'dalfox'
+brew 'ffuf'
+brew 'nikto'
+brew 'nuclei'
+brew 'sqlmap'
+
+################################################################################
+# Security & Privacy - Password Cracking
+################################################################################
+brew 'hashcat'
+brew 'hydra'
+brew 'john'
+
+################################################################################
+# Security & Privacy - Reverse Engineering
+################################################################################
+brew 'ghidra'
+brew 'radare2'
+
+################################################################################
+# Security & Privacy - VPN
+################################################################################
+cask 'nordvpn'
+cask 'tunnelblick'
+
+################################################################################
+# System Utilities - GNU Core Utilities
 ################################################################################
 brew 'bc'
 brew 'coreutils'
@@ -65,20 +481,19 @@ brew 'uutils-diffutils', link: false
 brew 'uutils-findutils', link: false
 
 ################################################################################
-# Command-Line Utilities
+# System Utilities - Command-Line Utilities
 ################################################################################
 brew 'file-formula'
 brew 'man-db'
 brew 'moreutils', link: false
+brew 'gufranco/tap/nazuke'
 brew 'parallel', link: false
 brew 'patchutils'
-brew 'gufranco/tap/nazuke'
 brew 'gufranco/tap/shiwake'
-brew 'tty-clock'
 brew 'util-linux'
 
 ################################################################################
-# Archives & Compression
+# System Utilities - Archives & Compression
 ################################################################################
 brew 'cpio'
 brew 'gzip'
@@ -90,7 +505,7 @@ brew 'zip'
 cask 'keka'
 
 ################################################################################
-# Disks, Filesystems & Disc Images
+# System Utilities - Disks, Filesystems & Disc Images
 ################################################################################
 brew 'gufranco/tap/enban'
 brew 'gufranco/tap/kakikomi'
@@ -100,463 +515,13 @@ brew 'gufranco/tap/nisemono'
 brew 'xorriso'
 
 ################################################################################
-# File Navigation & Search
+# System Utilities - Disk Cleanup
 ################################################################################
-brew 'fd'
-brew 'fzf'
-brew 'ranger'
-brew 'ripgrep'
-brew 'zoxide'
+cask 'cleanmymac'
+cask 'grandperspective'
 
 ################################################################################
-# Text Editors
-################################################################################
-brew 'nano'
-brew 'neovim'
-brew 'vim'
-
-################################################################################
-# Pagers & Viewers
-################################################################################
-brew 'glow'
-brew 'jless'
-brew 'less'
-brew 'most'
-
-################################################################################
-# JSON & YAML
-################################################################################
-brew 'jq'
-brew 'yq'
-
-################################################################################
-# Documents, PDF & OCR
-################################################################################
-brew 'pandoc'
-brew 'poppler'
-brew 'tectonic'
-
-################################################################################
-# Git
-################################################################################
-brew 'difftastic'
-brew 'git'
-brew 'git-absorb'
-brew 'git-cliff'
-brew 'git-crypt'
-brew 'git-delta'
-brew 'git-extras'
-brew 'git-filter-repo'
-brew 'tig'
-
-################################################################################
-# Code Hosting CLIs
-################################################################################
-brew 'gh'
-brew 'glab'
-brew 'withgraphite/tap/graphite'
-
-################################################################################
-# HTTP & Downloads
-################################################################################
-brew 'curl'
-brew 'grpcurl'
-brew 'internetarchive'
-brew 'wget'
-brew 'yt-dlp'
-
-################################################################################
-# Network Diagnostics
-################################################################################
-brew 'bandwhich'
-brew 'doggo'
-brew 'gping'
-brew 'mtr'
-brew 'nmap'
-brew 'telnet'
-brew 'whois'
-
-################################################################################
-# Remote Access & Tunnels
-################################################################################
-brew 'cloudflared'
-brew 'sshpass'
-
-################################################################################
-# Terminal Web Browsers
-################################################################################
-brew 'browsh-org/browsh/browsh'
-brew 'lynx'
-
-################################################################################
-# Mail & News
-################################################################################
-brew 'mailutils'
-brew 'neomutt'
-brew 'newsboat'
-brew 'urlview'
-
-################################################################################
-# Containers
-################################################################################
-brew 'colima'
-brew 'ctop'
-brew 'dive'
-brew 'docker'
-brew 'docker-credential-helper'
-brew 'gufranco/tap/kiban'
-brew 'lima-additional-guestagents'
-
-################################################################################
-# Kubernetes
-################################################################################
-brew 'helm'
-brew 'k9s'
-brew 'kubectx'
-brew 'kubernetes-cli'
-
-################################################################################
-# Infrastructure as Code
-################################################################################
-brew 'ansible'
-brew 'opentofu'
-brew 'hashicorp/tap/terraform'
-brew 'terraform-docs'
-
-################################################################################
-# Cloud & SaaS CLIs
-################################################################################
-brew 'awscli'
-brew 'flyctl'
-brew 'stripe-cli'
-cask 'session-manager-plugin'
-cask 'vercel'
-
-################################################################################
-# Databases
-################################################################################
-brew 'libpq'
-brew 'mongocli'
-brew 'pgcli'
-brew 'supabase'
-
-################################################################################
-# Secrets & Encryption
-################################################################################
-brew 'doppler'
-brew 'gufranco/tap/fusho'
-brew 'gnupg'
-brew 'pinentry-mac'
-brew 'sops'
-
-################################################################################
-# Security Scanning & Signing
-################################################################################
-brew 'cosign'
-brew 'gitleaks'
-brew 'semgrep'
-brew 'trivy'
-brew 'zizmor'
-
-################################################################################
-# Web Security Scanners
-################################################################################
-brew 'dalfox'
-brew 'ffuf'
-brew 'nikto'
-brew 'nuclei'
-brew 'sqlmap'
-
-################################################################################
-# Password Cracking
-################################################################################
-brew 'hashcat'
-brew 'hydra'
-brew 'john'
-
-################################################################################
-# Reverse Engineering
-################################################################################
-brew 'ghidra'
-brew 'radare2'
-
-################################################################################
-# Languages & Runtimes
-################################################################################
-brew 'oven-sh/bun/bun', link: true
-brew 'clojure/tools/clojure'
-brew 'go', link: true
-brew 'node', link: true
-brew 'openjdk@21', link: false
-brew 'python', link: true
-brew 'ruby', link: true
-brew 'rust', link: true
-
-################################################################################
-# Package & Version Managers
-################################################################################
-brew 'cocoapods'
-brew 'conan'
-brew 'mise'
-brew 'pnpm'
-brew 'uv'
-brew 'yarn'
-
-################################################################################
-# Compilers & Build Tools
-################################################################################
-brew 'autoconf'
-brew 'automake'
-brew 'bear'
-brew 'binutils'
-brew 'bison'
-brew 'cmake'
-brew 'gcc'
-brew 'gperf'
-brew 'libtool'
-brew 'llvm'
-brew 'm4'
-brew 'make'
-brew 'mingw-w64'
-brew 'pkgconf'
-
-################################################################################
-# Libraries
-################################################################################
-brew 'ca-certificates'
-brew 'gettext'
-brew 'libiconv'
-brew 'ncurses'
-brew 'openssl'
-brew 'readline'
-brew 'sdl2-compat'
-brew 'shared-mime-info'
-brew 'zlib'
-
-################################################################################
-# Linters - Shell, CI & Containers
-################################################################################
-brew 'actionlint'
-brew 'checkmake'
-brew 'hadolint'
-brew 'markdownlint-cli2'
-brew 'shellcheck'
-brew 'shfmt'
-brew 'yamllint'
-
-################################################################################
-# Linters - Programming Languages
-################################################################################
-brew 'ast-grep'
-brew 'cppcheck'
-brew 'detekt'
-brew 'gnu-indent'
-brew 'golangci-lint'
-brew 'luacheck'
-brew 'pmd'
-brew 'pyright'
-brew 'rubocop'
-brew 'swiftlint'
-brew 'vint'
-
-################################################################################
-# Spelling & Prose
-################################################################################
-brew 'aspell'
-brew 'typos-cli'
-brew 'vale'
-
-################################################################################
-# Testing & Coverage
-################################################################################
-brew 'bats-core'
-brew 'gcovr'
-brew 'lychee'
-
-################################################################################
-# Benchmarking & Load Testing
-################################################################################
-brew 'hyperfine'
-brew 'k6'
-brew 'stress-ng'
-brew 'toxiproxy'
-
-################################################################################
-# Developer Utilities
-################################################################################
-brew 'act'
-brew 'entr'
-brew 'fswatch'
-brew 'mkcert'
-brew 'pre-commit'
-brew 'pygments'
-brew 'universal-ctags'
-
-################################################################################
-# System Monitoring
-################################################################################
-brew 'fastfetch'
-brew 'htop'
-brew 'macmon' if Hardware::CPU.arm?
-brew 'osx-cpu-temp' if Hardware::CPU.intel?
-
-################################################################################
-# Log Analysis
-################################################################################
-brew 'goaccess'
-brew 'lnav'
-
-################################################################################
-# macOS Integration
-################################################################################
-brew 'mas'
-brew 'media-control'
-
-################################################################################
-# Backup & Sync
-################################################################################
-brew 'rclone'
-brew 'rsync'
-
-################################################################################
-# Image Processing
-################################################################################
-brew 'exiftool'
-brew 'imagemagick'
-brew 'pngquant'
-brew 'potrace'
-
-################################################################################
-# Video & Subtitles
-################################################################################
-brew 'ffmpeg'
-brew 'gufranco/tap/jimaku'
-brew 'gufranco/tap/yakitsuke'
-
-################################################################################
-# Terminal Music Players
-################################################################################
-brew 'bjarneo/cliamp/cliamp'
-brew 'cmus'
-
-################################################################################
-# Local AI Inference
-################################################################################
-brew 'apfel' if Hardware::CPU.arm?
-brew 'ollama'
-
-################################################################################
-# AI Coding CLIs
-################################################################################
-brew 'agent-browser'
-brew 'rtk'
-
-################################################################################
-# Retro Development Toolchains
-################################################################################
-brew 'cc65'
-brew 'gufranco/tap/marsdev'
-brew 'dciabrin/ngdevkit/ngdevkit', args: Hardware::CPU.arm? ? ['force-bottle'] : []
-brew 'dciabrin/ngdevkit/ngdevkit-toolchain', args: Hardware::CPU.arm? ? ['force-bottle'] : []
-brew 'rgbds'
-brew 'sdcc'
-
-################################################################################
-# Retro ROM, Patch & Media Tools
-################################################################################
-brew 'gufranco/tap/anypatch'
-brew 'gufranco/tap/fdstoolkit'
-brew 'gufranco/tap/kirisute'
-brew 'gufranco/tap/maeyomi'
-brew 'gufranco/tap/maxcso'
-brew 'ucon64'
-
-################################################################################
-# Terminals
-################################################################################
-cask 'ghostty'
-
-################################################################################
-# Code Editors & IDEs
-################################################################################
-cask 'android-studio'
-cask 'sublime-text'
-cask 'visual-studio-code'
-
-################################################################################
-# AI Assistants
-################################################################################
-cask 'claude'
-cask 'lm-studio' if Hardware::CPU.arm?
-
-################################################################################
-# AI Coding Agents
-################################################################################
-cask 'claude-code@latest'
-
-################################################################################
-# Database Clients
-################################################################################
-cask 'db-browser-for-sqlite'
-cask 'dbeaver-community'
-cask 'mongodb-compass'
-cask 'redis-insight'
-
-################################################################################
-# Network & HTTP Debugging
-################################################################################
-cask 'mitmproxy'
-cask 'postman'
-cask 'wireshark-app'
-
-################################################################################
-# Browsers
-################################################################################
-cask 'firefox'
-cask 'google-chrome'
-
-################################################################################
-# VPN & Tunnels
-################################################################################
-cask 'ngrok'
-cask 'nordvpn'
-cask 'tunnelblick'
-
-################################################################################
-# Communication
-################################################################################
-cask 'discord'
-cask 'slack'
-
-################################################################################
-# Notes & Planning
-################################################################################
-cask 'granola'
-cask 'linear'
-cask 'obsidian'
-
-################################################################################
-# Office & Reading
-################################################################################
-cask 'calibre'
-cask 'libreoffice'
-cask 'libreoffice-language-pack'
-
-################################################################################
-# Desktop Utilities
-################################################################################
-cask 'maccy'
-cask 'shottr'
-
-################################################################################
-# System Monitoring
-################################################################################
-cask 'coconutbattery'
-cask 'mx-power-gadget' if Hardware::CPU.arm?
-cask 'stats'
-
-################################################################################
-# Displays & Peripherals
+# System Utilities - Displays & Peripherals
 ################################################################################
 # cask 'displaylink'
 cask 'gufranco/tap/huion-tablet'
@@ -564,42 +529,74 @@ cask 'monitorcontrol'
 cask 'openlogi'
 
 ################################################################################
-# Disk Cleanup
+# System Utilities - macOS Integration
 ################################################################################
-cask 'cleanmymac'
-cask 'grandperspective'
+brew 'mas'
+brew 'media-control'
 
 ################################################################################
-# File Transfer & Sync
+# Terminal & Shell - Shells
 ################################################################################
-cask 'cyberduck'
-cask 'maestral'
+brew 'bash'
+brew 'fish'
+brew 'zsh'
 
 ################################################################################
-# Downloads
+# Terminal & Shell - Terminal Emulators
 ################################################################################
-cask 'jdownloader'
-cask 'transmission'
+cask 'ghostty'
 
 ################################################################################
-# Design & Vector
+# Terminal & Shell - Multiplexers
 ################################################################################
-cask 'figma'
+brew 'pam-reattach'
+brew 'screen'
+brew 'tmux'
+brew 'tmuxp'
 
 ################################################################################
-# Image Editing & Painting
+# Terminal & Shell - Helpers
 ################################################################################
-cask 'gimp'
-cask 'krita'
-cask 'gufranco/tap/lazpaint' if Hardware::CPU.intel?
+brew 'atuin'
+brew 'direnv'
+brew 'gum'
 
 ################################################################################
-# Pixel Art & Sprites
+# Terminal & Shell - Pagers & Viewers
 ################################################################################
-brew 'gufranco/tap/aseprite', postinstall: '{ [ ! -L /Applications/Aseprite.app ] || rm /Applications/Aseprite.app; } && rsync -a --delete "${HOMEBREW_PREFIX:?}/opt/aseprite/Aseprite.app/" /Applications/Aseprite.app/'
-cask 'gufranco/tap/libresprite'
-cask 'gufranco/tap/pikopixel' if Hardware::CPU.intel?
-cask 'gufranco/tap/pixelorama'
+brew 'glow'
+brew 'jless'
+brew 'less'
+brew 'most'
+
+################################################################################
+# Text Editors - Terminal
+################################################################################
+brew 'nano'
+brew 'neovim'
+brew 'vim'
+
+################################################################################
+# Text Editors - Code Editors & IDEs
+################################################################################
+cask 'android-studio'
+cask 'sublime-text'
+cask 'visual-studio-code'
+
+################################################################################
+# Video & Media - Processing & Subtitles
+################################################################################
+brew 'ffmpeg'
+brew 'gufranco/tap/jimaku'
+brew 'gufranco/tap/yakitsuke'
+cask 'handbrake-app'
+cask 'losslesscut'
+
+################################################################################
+# Video & Media - Players
+################################################################################
+cask 'iina'
+cask 'vlc'
 
 ################################################################################
 # Electronics & Microcontrollers
@@ -621,47 +618,6 @@ brew 'yices2'
 brew 'yosys'
 
 ################################################################################
-# Video Editing & Recording
-################################################################################
-cask 'handbrake-app'
-cask 'keycastr'
-cask 'losslesscut'
-cask 'obs'
-
-################################################################################
-# Media Players
-################################################################################
-cask 'foobar2000'
-cask 'iina'
-cask 'spotify'
-cask 'vlc'
-
-################################################################################
-# DAWs & Audio Editors
-################################################################################
-cask 'ableton-live-suite'
-cask 'audacity'
-cask 'gufranco/tap/lmms' if Hardware::CPU.intel?
-cask 'gufranco/tap/m-vave-cubesuite' if Hardware::CPU.intel?
-cask 'gufranco/tap/m-vave-m-upgrade'
-cask 'gufranco/tap/m-vave-midi-suite'
-cask 'midi-monitor'
-cask 'reaper'
-
-################################################################################
-# Trackers & Chiptune
-################################################################################
-cask 'gufranco/tap/furnace'
-cask 'gufranco/tap/sunvox'
-
-################################################################################
-# Synthesizers
-################################################################################
-cask 'gufranco/tap/socalabs-sn76489'
-cask 'surge-xt'
-cask 'vcv-rack'
-
-################################################################################
 # Game Engines
 ################################################################################
 cask 'defold'
@@ -674,6 +630,26 @@ cask 'godot'
 ################################################################################
 cask 'gufranco/tap/ldtk'
 cask 'tiled'
+
+################################################################################
+# Retro Development Toolchains
+################################################################################
+brew 'cc65'
+brew 'gufranco/tap/marsdev'
+brew 'dciabrin/ngdevkit/ngdevkit', args: Hardware::CPU.arm? ? ['force-bottle'] : []
+brew 'dciabrin/ngdevkit/ngdevkit-toolchain', args: Hardware::CPU.arm? ? ['force-bottle'] : []
+brew 'rgbds'
+brew 'sdcc'
+
+################################################################################
+# Retro ROM, Patch & Media Tools
+################################################################################
+brew 'gufranco/tap/anypatch'
+brew 'gufranco/tap/fdstoolkit'
+brew 'gufranco/tap/kirisute'
+brew 'gufranco/tap/maeyomi'
+brew 'gufranco/tap/maxcso'
+brew 'ucon64'
 
 ################################################################################
 # Emulators - Multi-System & Frontends

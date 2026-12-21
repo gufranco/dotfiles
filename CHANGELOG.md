@@ -1,3 +1,10 @@
+# [2.13.0](https://github.com/gufranco/dotfiles/compare/v2.12.0...v2.13.0) (2026-12-21)
+
+
+### Features
+
+* **zsh:** prune docker, gradle, worktrees in f5 ([a3f055b](https://github.com/gufranco/dotfiles/commit/a3f055bf317621925f0301d591d0bac333b47582))
+
 # [2.12.0](https://github.com/gufranco/dotfiles/compare/v2.11.1...v2.12.0) (2026-12-18)
 
 

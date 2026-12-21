@@ -3,6 +3,22 @@
 ################################################################################
 # Update and upgrade everything (f5)
 ################################################################################
+function __f5_prune_worktrees() {
+  setopt local_options null_glob
+  local dir gitdir common failed=0
+  for dir in "$HOME/.cache"/*/; do
+    dir="${dir%/}"
+    [ -f "$dir/.git" ] || continue
+    gitdir="$(git -C "$dir" rev-parse --absolute-git-dir)" || { failed=1; continue; }
+    case "$gitdir" in */worktrees/*) ;; *) continue ;; esac
+    [ -n "$(find "$gitdir/index" -mtime -7 2>/dev/null)" ] && continue
+    [ -z "$(git -C "$dir" status --porcelain)" ] || continue
+    common="$(git -C "$dir" rev-parse --path-format=absolute --git-common-dir)" || { failed=1; continue; }
+    git --git-dir="$common" worktree remove "$dir" || failed=1
+  done
+  return "$failed"
+}
+
 function f5() {
   setopt local_options local_traps null_glob
   local failed=0 dir apps app apppath cache
@@ -104,11 +120,20 @@ function f5() {
   command -v uv >/dev/null && ! pgrep -x uv >/dev/null && { UV_LOCK_TIMEOUT=15 uv cache prune || ((failed++)); }
   command -v go >/dev/null && { go clean -cache || ((failed++)); }
   command -v pod >/dev/null && { pod cache clean --all || ((failed++)); }
+  [ -d "$HOME/.gradle/caches" ] && { command rm -rf "$HOME/.gradle/caches" || ((failed++)); }
+  __f5_prune_worktrees || ((failed++))
 
   # Xcode
   [ -d "$HOME/Library/Developer/Xcode/DerivedData" ] &&
     { command rm -rf "$HOME/Library/Developer/Xcode/DerivedData" || ((failed++)); }
   command -v xcrun >/dev/null && { xcrun simctl delete unavailable || ((failed++)); }
+
+  if command -v docker >/dev/null && docker info >/dev/null 2>&1; then
+    docker builder prune -af || ((failed++))
+    docker image prune -f || ((failed++))
+  fi
+  command -v colima >/dev/null && colima status >/dev/null 2>&1 &&
+    { colima ssh -- sudo fstrim -a || ((failed++)); }
 
   # Shell and tmux reload
   command rm -rf "${__EVAL_CACHE_DIR:?}"

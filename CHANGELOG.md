@@ -1,3 +1,10 @@
+# [2.14.0](https://github.com/gufranco/dotfiles/compare/v2.13.0...v2.14.0) (2026-12-29)
+
+
+### Features
+
+* **brew:** require 2 TB for GarageBand and games ([e4e131a](https://github.com/gufranco/dotfiles/commit/e4e131a2827eeb59cac4dd5da553fdc249bd5df6))
+
 # [2.13.0](https://github.com/gufranco/dotfiles/compare/v2.12.0...v2.13.0) (2026-12-21)
 
 

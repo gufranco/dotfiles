@@ -1,3 +1,10 @@
+# [2.15.0](https://github.com/gufranco/dotfiles/compare/v2.14.0...v2.15.0) (2026-12-30)
+
+
+### Features
+
+* **brew:** add redumper and three tap apps ([f9df101](https://github.com/gufranco/dotfiles/commit/f9df1010b102173df0fe886a64d997633af3f32c))
+
 # [2.14.0](https://github.com/gufranco/dotfiles/compare/v2.13.0...v2.14.0) (2026-12-29)
 
 

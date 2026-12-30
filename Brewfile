@@ -426,7 +426,7 @@ cask 'libreoffice-language-pack'
 ################################################################################
 brew 'asciinema'
 brew 'vhs'
-cask 'bettercapture'
+cask 'bettercapture' if Hardware::CPU.arm?
 cask 'keyty'
 cask 'obs'
 cask 'shottr'
@@ -687,10 +687,10 @@ brew 'mednafen'
 cask 'ares-emulator'
 cask 'gufranco/tap/flycast'
 cask 'drhelius/geardome/gearcoleco'
-cask 'drhelius/geardome/geargrafx'
-cask 'drhelius/geardome/gearlynx'
+cask 'drhelius/geardome/geargrafx' if Hardware::CPU.arm?
+cask 'drhelius/geardome/gearlynx' if Hardware::CPU.arm?
 cask 'drhelius/geardome/gearsystem'
-cask 'drhelius/geardome/geartowns'
+cask 'drhelius/geardome/geartowns' if Hardware::CPU.arm?
 cask 'gufranco/tap/mesen'
 cask 'retroarch-metal'
 

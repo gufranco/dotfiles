@@ -8,6 +8,13 @@ disk_bytes = Utils.safe_popen_read('diskutil', 'info', '/dev/disk0')[/\((\d+) By
 storage = ((disk_bytes / 1_073_741_824) + 255) / 256 * 256
 
 ################################################################################
+# Gatekeeper
+################################################################################
+unquarantine = lambda do |target|
+  "spctl --assess --type execute '#{target}' 2>/dev/null || xattr -dr com.apple.quarantine '#{target}'"
+end
+
+################################################################################
 # Homebrew taps
 ################################################################################
 tap 'bjarneo/cliamp', trusted: true
@@ -65,19 +72,21 @@ cask 'spotify'
 ################################################################################
 cask 'ableton-live-suite'
 cask 'audacity'
-cask 'gufranco/tap/lmms' if Hardware::CPU.intel?
-cask 'gufranco/tap/m-vave-cubesuite' if Hardware::CPU.intel?
-cask 'gufranco/tap/m-vave-m-upgrade'
-cask 'gufranco/tap/m-vave-midi-suite'
+if Hardware::CPU.intel?
+  cask 'gufranco/tap/lmms', postinstall: unquarantine.call('/Applications/LMMS.app')
+  cask 'gufranco/tap/m-vave-cubesuite', postinstall: unquarantine.call('/Applications/CubeSuite.app')
+end
+cask 'gufranco/tap/m-vave-m-upgrade', postinstall: unquarantine.call('/Applications/M-UPGRADE.app')
+cask 'gufranco/tap/m-vave-midi-suite', postinstall: unquarantine.call('/Applications/MidiSuite.app')
 cask 'midi-monitor'
 cask 'reaper'
 
 ################################################################################
 # Audio & Music - Trackers & Chiptune
 ################################################################################
-cask 'gufranco/tap/famistudio'
-cask 'gufranco/tap/furnace'
-cask 'gufranco/tap/sunvox'
+cask 'gufranco/tap/famistudio', postinstall: unquarantine.call('/Applications/FamiStudio.app')
+cask 'gufranco/tap/furnace', postinstall: unquarantine.call('/Applications/Furnace.app')
+cask 'gufranco/tap/sunvox', postinstall: unquarantine.call('/Applications/SunVox.app')
 
 ################################################################################
 # Audio & Music - Synthesizers
@@ -352,7 +361,7 @@ brew 'potrace'
 ################################################################################
 cask 'gimp'
 cask 'krita'
-cask 'gufranco/tap/lazpaint' if Hardware::CPU.intel?
+cask 'gufranco/tap/lazpaint', postinstall: unquarantine.call('/Applications/LazPaint.app') if Hardware::CPU.intel?
 
 ################################################################################
 # Image & Graphics - Pixel Art & Sprites
@@ -360,9 +369,9 @@ cask 'gufranco/tap/lazpaint' if Hardware::CPU.intel?
 brew 'gufranco/tap/aseprite',
      postinstall: 'rm -rf /Applications/Aseprite.app && ' \
                   'ditto "${HOMEBREW_PREFIX:?}/opt/aseprite/Aseprite.app" /Applications/Aseprite.app'
-cask 'gufranco/tap/libresprite'
-cask 'gufranco/tap/pikopixel' if Hardware::CPU.intel?
-cask 'gufranco/tap/pixelorama'
+cask 'gufranco/tap/libresprite', postinstall: unquarantine.call('/Applications/libresprite.app')
+cask 'gufranco/tap/pikopixel', postinstall: unquarantine.call('/Applications/PikoPixel.app') if Hardware::CPU.intel?
+cask 'gufranco/tap/pixelorama', postinstall: unquarantine.call('/Applications/Pixelorama.app')
 
 ################################################################################
 # Menu Bar Apps
@@ -546,7 +555,7 @@ cask 'pearcleaner'
 # System Utilities - Displays & Peripherals
 ################################################################################
 # cask 'displaylink'
-cask 'gufranco/tap/huion-tablet'
+cask 'gufranco/tap/huion-tablet', postinstall: unquarantine.call('/Applications/HuionTablet.app')
 cask 'monitorcontrol'
 cask 'openlogi'
 
@@ -655,7 +664,7 @@ cask 'godot'
 ################################################################################
 # Level Editors
 ################################################################################
-# cask 'gufranco/tap/ldtk'
+# cask 'gufranco/tap/ldtk', postinstall: unquarantine.call('/Applications/LDtk.app')
 cask 'tiled'
 
 ################################################################################
@@ -686,23 +695,23 @@ brew 'ucon64'
 brew 'mame'
 brew 'mednafen'
 cask 'ares-emulator'
-cask 'gufranco/tap/flycast'
+cask 'gufranco/tap/flycast', postinstall: unquarantine.call('/Applications/Flycast.app')
 cask 'drhelius/geardome/gearcoleco'
 cask 'drhelius/geardome/geargrafx' if Hardware::CPU.arm?
 cask 'drhelius/geardome/gearlynx' if Hardware::CPU.arm?
 cask 'drhelius/geardome/gearsystem'
 cask 'drhelius/geardome/geartowns' if Hardware::CPU.arm?
-cask 'gufranco/tap/mesen'
+cask 'gufranco/tap/mesen', postinstall: unquarantine.call('/Applications/Mesen.app')
 cask 'retroarch-metal'
 
 ################################################################################
 # Emulators - Nintendo
 ################################################################################
 brew 'gufranco/tap/zsnes'
-cask 'gufranco/tap/azahar'
+cask 'gufranco/tap/azahar', postinstall: unquarantine.call('/Applications/Azahar.app')
 cask 'dolphin'
 cask 'drhelius/geardome/gearboy'
-cask 'gufranco/tap/melonds'
+cask 'gufranco/tap/melonds', postinstall: unquarantine.call('/Applications/melonDS.app')
 cask 'mgba-app'
 cask 'snes9x'
 
@@ -711,9 +720,11 @@ cask 'snes9x'
 ################################################################################
 cask 'pcsx2' if Hardware::CPU.intel?
 cask 'ppsspp-emulator'
-cask 'gufranco/tap/rpcs3'
-cask 'gufranco/tap/shadps4' if Hardware::CPU.intel?
-cask 'gufranco/tap/vita3k'
+cask 'gufranco/tap/rpcs3', postinstall: unquarantine.call('/Applications/RPCS3.app')
+if Hardware::CPU.intel?
+  cask 'gufranco/tap/shadps4', postinstall: unquarantine.call("#{HOMEBREW_PREFIX}/Caskroom/shadps4")
+end
+cask 'gufranco/tap/vita3k', postinstall: unquarantine.call('/Applications/Vita3K.app')
 
 ################################################################################
 # Virtualization

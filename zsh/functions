@@ -21,7 +21,7 @@ function __f5_prune_worktrees() {
 
 function f5() {
   setopt local_options local_traps null_glob
-  local failed=0 dir apps app apppath cache
+  local failed=0 dir cache
 
   # Sudo
   local keepalive_pid keepalive_interval=60 keepalive_rounds=720
@@ -85,17 +85,6 @@ function f5() {
   [ -n "$cache" ] && { command rm -rf "${cache:?}" || ((failed++)); }
 
   # macOS apps
-  if command -v jq >/dev/null; then
-    apps="$(brew info --cask --json=v2 --installed |
-      jq -r '.casks[] | select(.tap == "gufranco/tap") | .artifacts[].app[]? // empty')" || ((failed++))
-    while IFS= read -r app; do
-      [ -n "$app" ] || continue
-      apppath="/Applications/${app##*/}"
-      [ -e "$apppath" ] || continue
-      xattr -p com.apple.quarantine "$apppath" >/dev/null 2>&1 || continue
-      xattr -dr com.apple.quarantine "$apppath" || ((failed++))
-    done <<<"$apps"
-  fi
   command -v mas >/dev/null && { sudo mas update || ((failed++)); }
   if [ "$(sw_vers -productVersion | cut -d. -f1)" -lt 26 ]; then
     sudo find /private/var/folders/ -type d -name com.apple.dock.launchpad -exec rm -rf {} + && killall Dock

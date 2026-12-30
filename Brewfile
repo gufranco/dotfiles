@@ -676,6 +676,7 @@ brew 'gufranco/tap/kirisute'
 brew 'gufranco/tap/maeyomi'
 brew 'gufranco/tap/maxcso'
 brew 'gufranco/tap/redumper'
+brew 'rom-tools'
 brew 'ucon64'
 
 ################################################################################

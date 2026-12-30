@@ -1,3 +1,15 @@
+# [2.16.0](https://github.com/gufranco/dotfiles/compare/v2.15.0...v2.16.0) (2026-12-30)
+
+
+### Bug Fixes
+
+* **brew:** skip arm-only casks on Intel ([cba03be](https://github.com/gufranco/dotfiles/commit/cba03beb5d0ea2cd71f4c7e104de6efac5454156))
+
+
+### Features
+
+* **brew:** add henkan ([f3f7bb1](https://github.com/gufranco/dotfiles/commit/f3f7bb1cd7f132d7e6df9939c1b5bf2e3e82c039))
+
 # [2.15.0](https://github.com/gufranco/dotfiles/compare/v2.14.0...v2.15.0) (2026-12-30)
 
 

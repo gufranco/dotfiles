@@ -673,6 +673,7 @@ brew 'sdcc'
 ################################################################################
 brew 'gufranco/tap/anypatch'
 brew 'gufranco/tap/fdstoolkit'
+brew 'gufranco/tap/henkan'
 brew 'gufranco/tap/kirisute'
 brew 'gufranco/tap/maeyomi'
 brew 'gufranco/tap/maxcso'

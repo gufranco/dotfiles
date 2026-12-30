@@ -292,7 +292,7 @@ brew 'entr'
 brew 'fswatch'
 brew 'mkcert'
 brew 'pre-commit'
-brew 'pygments'
+brew 'pygments', link: :overwrite
 brew 'universal-ctags'
 cask 'devcleaner'
 

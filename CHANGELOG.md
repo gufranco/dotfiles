@@ -1,3 +1,15 @@
+# [2.18.0](https://github.com/gufranco/dotfiles/compare/v2.17.0...v2.18.0) (2026-12-30)
+
+
+### Bug Fixes
+
+* **brew:** relink pygments when uv replaces it ([8d4eb0e](https://github.com/gufranco/dotfiles/commit/8d4eb0e4c2ed71f9f12b72ac349911ceba71d481))
+
+
+### Features
+
+* **brew:** pick thaw by macos version ([8d75a3b](https://github.com/gufranco/dotfiles/commit/8d75a3b9c6148374eee06bd29cb1e10af6985656))
+
 # [2.17.0](https://github.com/gufranco/dotfiles/compare/v2.16.0...v2.17.0) (2026-12-30)
 
 

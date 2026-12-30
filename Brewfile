@@ -18,6 +18,7 @@ tap 'drhelius/geardome', trusted: true
 tap 'gufranco/tap', trusted: true
 tap 'hashicorp/tap', trusted: true
 tap 'oven-sh/bun', trusted: true
+tap 'thaw-app/tap', trusted: true
 tap 'withgraphite/tap', trusted: true
 
 ################################################################################
@@ -365,7 +366,8 @@ cask 'gufranco/tap/pixelorama', postinstall: 'xattr -dr com.apple.quarantine /Ap
 ################################################################################
 # Menu Bar Apps
 ################################################################################
-cask 'thaw'
+cask 'thaw' if MacOS.version >= :golden_gate
+cask 'thaw-app/tap/thaw@2' if MacOS.version == :tahoe
 
 ################################################################################
 # Network Tools - Diagnostics

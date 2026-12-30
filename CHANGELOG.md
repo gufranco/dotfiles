@@ -1,3 +1,10 @@
+# [2.17.0](https://github.com/gufranco/dotfiles/compare/v2.16.0...v2.17.0) (2026-12-30)
+
+
+### Features
+
+* **brew:** add rom-tools ([e78fb7c](https://github.com/gufranco/dotfiles/commit/e78fb7c6580abbef270f8ccb62e04e89b65cf109))
+
 # [2.16.0](https://github.com/gufranco/dotfiles/compare/v2.15.0...v2.16.0) (2026-12-30)
 
 

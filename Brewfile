@@ -75,6 +75,7 @@ cask 'reaper'
 ################################################################################
 # Audio & Music - Trackers & Chiptune
 ################################################################################
+cask 'gufranco/tap/famistudio'
 cask 'gufranco/tap/furnace'
 cask 'gufranco/tap/sunvox'
 
@@ -675,6 +676,7 @@ brew 'gufranco/tap/fdstoolkit'
 brew 'gufranco/tap/kirisute'
 brew 'gufranco/tap/maeyomi'
 brew 'gufranco/tap/maxcso'
+brew 'gufranco/tap/redumper'
 brew 'ucon64'
 
 ################################################################################
@@ -683,6 +685,7 @@ brew 'ucon64'
 brew 'mame'
 brew 'mednafen'
 cask 'ares-emulator'
+cask 'gufranco/tap/flycast'
 cask 'drhelius/geardome/gearcoleco'
 cask 'drhelius/geardome/geargrafx'
 cask 'drhelius/geardome/gearlynx'
@@ -698,6 +701,7 @@ brew 'gufranco/tap/zsnes'
 cask 'gufranco/tap/azahar'
 cask 'dolphin'
 cask 'drhelius/geardome/gearboy'
+cask 'gufranco/tap/melonds'
 cask 'mgba-app'
 cask 'snes9x'
 

@@ -1,3 +1,10 @@
+# [2.20.0](https://github.com/gufranco/dotfiles/compare/v2.19.0...v2.20.0) (2027-01-01)
+
+
+### Features
+
+* **ghostty:** use more of the screen ([8b12dc7](https://github.com/gufranco/dotfiles/commit/8b12dc7f3f617cb838dc5501af997ebbb62a0294))
+
 # [2.19.0](https://github.com/gufranco/dotfiles/compare/v2.18.0...v2.19.0) (2027-01-01)
 
 

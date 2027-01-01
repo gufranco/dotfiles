@@ -1,3 +1,10 @@
+# [2.19.0](https://github.com/gufranco/dotfiles/compare/v2.18.0...v2.19.0) (2027-01-01)
+
+
+### Features
+
+* **tmux:** split the status line in two ([88ada0d](https://github.com/gufranco/dotfiles/commit/88ada0deb404ec0fb53fb41d206ae0fb1ac8602a))
+
 # [2.18.0](https://github.com/gufranco/dotfiles/compare/v2.17.0...v2.18.0) (2026-12-30)
 
 

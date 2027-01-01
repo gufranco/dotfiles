@@ -5,6 +5,8 @@
 # Theme
 ################################################################################
 theme = Catppuccin Mocha
+# Crust, so the window edges match the tmux bars. tmux paints the panes itself.
+background = #11111b
 
 ################################################################################
 # Font
@@ -13,13 +15,15 @@ font-family = "JetBrainsMono Nerd Font Mono"
 font-size = 14
 font-feature = calt
 font-feature = liga
-adjust-cell-height = 10%
+adjust-cell-height = 8%
 
 ################################################################################
 # Window
 ################################################################################
-window-padding-x = 8
-window-padding-y = 6
+window-padding-x = 2
+window-padding-y = 2
+window-padding-balance = true
+window-padding-color = extend
 window-decoration = auto
 window-save-state = always
 confirm-close-surface = false
@@ -80,5 +84,5 @@ keybind = super+zero=reset_font_size
 # macOS
 ################################################################################
 macos-option-as-alt = true
-macos-titlebar-style = tabs
+macos-titlebar-style = transparent
 macos-window-shadow = true

@@ -1,3 +1,10 @@
+## [2.20.1](https://github.com/gufranco/dotfiles/compare/v2.20.0...v2.20.1) (2027-01-01)
+
+
+### Bug Fixes
+
+* **tmux:** round the end of the session pill ([124d264](https://github.com/gufranco/dotfiles/commit/124d264df4c969ff91fd74288d3e52be5b127774))
+
 # [2.20.0](https://github.com/gufranco/dotfiles/compare/v2.19.0...v2.20.0) (2027-01-01)
 
 
